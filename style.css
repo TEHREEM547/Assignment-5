@@ -1,0 +1,126 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#9de7f4;
+    padding:15px 50px;
+}
+
+.logo{
+    color:white;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:rgb(102, 180, 248);
+}
+
+/* Hero Section */
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:80px 50px;
+    background:rgb(255, 255, 255);
+}
+
+.hero-text h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.hero-text h3{
+    color:rgb(100, 225, 245);
+    margin-bottom:10px;
+}
+
+.hero-text p{
+    margin-bottom:20px;
+}
+
+.hero-text button{
+    padding:10px 20px;
+    border:none;
+    background:rgb(88, 182, 245);
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.hero-image img{
+    width:200px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* Sections */
+.about,
+.skills,
+.projects,
+.contact{
+    padding:50px;
+    text-align:center;
+}
+
+.about h2,
+.skills h2,
+.projects h2,
+.contact h2{
+    margin-bottom:20px;
+}
+
+/* Skills */
+.skill-box{
+    display:inline-block;
+    background:#5edbf4;
+    color:white;
+    padding:10px 20px;
+    margin:10px;
+    border-radius:5px;
+}
+
+/* Projects */
+.project-card{
+    background:rgb(83, 212, 238);
+    width:250px;
+    margin:15px auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(21, 19, 19, 0.1);
+}
+
+/* Footer */
+footer{
+    background:#9bcbe9;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
